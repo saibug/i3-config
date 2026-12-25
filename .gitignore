@@ -1,0 +1,5 @@
+# monitor EDIDs: hardware identifiers, specific to each machine
+home/.config/autorandr/*/setup
+*.bak
+*.swp
+__pycache__/

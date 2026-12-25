@@ -1,0 +1,6 @@
+#!/bin/sh
+# Runs after each profile change: wallpaper and brightness shown in the bar
+feh --bg-scale "$HOME/Pictures/my_pic.jpg"
+py3-cmd refresh external_script >/dev/null 2>&1
+"$HOME/.config/i3/workspaces.py"
+exit 0

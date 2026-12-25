@@ -1,0 +1,11 @@
+configuration {
+    modi: "drun,run,window";
+    font: "JetBrains Mono 11";
+    show-icons: true;
+    terminal: "terminator";
+    display-drun: "Apps";
+    display-run: "Run";
+    display-window: "Windows";
+    drun-display-format: "{name}";
+}
+@theme "nord"
